@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #222;
+  transition: background 0.5s, color 0.5s;
+}
+
+header {
+  text-align: center;
+  padding: 30px 20px;
+  background: #003366;
+  color: white;
+}
+
+header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid white;
+}
+
+header nav {
+  margin-top: 15px;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: #ffcc00;
+}
+
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #003366;
+}
+
+p, li {
+  line-height: 1.6;
+}
+
+.skills ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  text-align: left;
+}
+
+.skills li {
+  background: #e9f0ff;
+  padding: 10px;
+  border-radius: 8px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.skills li:hover {
+  background: #cde0ff;
+  transform: scale(1.05);
+}
+
+.projects .card {
+  background: #f1f5ff;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.projects .card:hover {
+  transform: scale(1.05);
+}
+
+
+form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+input[type="submit"] {
+  background: #003366;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+input[type="submit"]:hover {
+  background: #0055aa;
+}
+
+footer {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+.dark-mode header, .dark-mode footer {
+  background-color: #000000;
+}
+
+.dark-mode .skills li {
+  background: #1e1e1e;
+}
+
+.dark-mode .projects .card {
+  background: #1a1a1a;
+}
+
+.pdf-link {
+  font-size: large;
+  color: red;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.pdf-link:hover {
+  text-decoration: underline;
+  color: darkred;
+}

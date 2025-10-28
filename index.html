@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Muhammad Junaid Attique</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header
+      class="flex flex-col md:flex-row md:justify-between md:items-center text-center md:text-left relative"
+    >
+      <div>
+        <img
+          src="logo.jpg"
+          alt="Your Logo/Photo"
+          class="w-24 h-24 md:w-32 md:h-32 mx-auto md:mx-0 rounded-full border-4 border-white"
+        />
+        <h1 class="text-xl md:text-2xl font-bold mt-2">
+          Muhammad Junaid Attique
+        </h1>
+        <p class="text-sm md:text-base">
+          Computer Science Student | Aspiring Web Developer
+        </p>
+      </div>
+
+      <button
+        id="menu-toggle"
+        class="md:hidden bg-yellow-400 text-black px-3 py-2 rounded mt-4 mx-auto"
+      >
+        ☰ Menu
+      </button>
+
+      <nav
+        id="nav-links"
+        class=" text-2xl md:flex flex-col md:flex-row gap-3 mt-3 md:mt-0"
+      >
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <a href="awd1.pdf" target="_blank" class="pdf-link">Click here to See Documentation</a>
+    <section id="about" class="px-4 md:px-12">
+      <h2>About Me</h2>
+      <p>
+        I am a university student pursuing a degree in Computer Science with a
+        strong passion for web development and modern technologies. Over the
+        course of my studies, I have developed multiple projects that showcase
+        my creativity and technical growth. My notable projects include Bus
+        Route and Ticket Check, a web-based system for checking routes and
+        tickets; Sour Tastye, a dynamic food website designed with engaging user
+        interaction; and Good Night Planes, an aircraft hangar booking platform
+        that connects aircraft owners with hangar providers. Through these
+        projects, I have gained valuable experience in HTML, CSS, JavaScript,
+        and responsive design. I enjoy exploring new tools, improving my
+        problem-solving skills, and building efficient, user-focused web
+        applications that create real-world impact.
+      </p>
+    </section>
+
+    <section id="education" class="px-4 md:px-12">
+      <h2>Education</h2>
+      <ul style="list-style: none">
+        <li>
+          <b>BS Computer Science</b> – University of Gujrat, Gujrat (2023–2027)
+        </li>
+        <li>
+          <b>Intermediate (ICS)</b> – Punjab Group of Colleges, Gujrat
+          (2021–2023)
+        </li>
+        <li>
+          <b>Matric (Computer Science)</b> – The Cathedral School, Jalalpur
+          Jattan (2019–2021)
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" class="skills px-4 md:px-12">
+      <h2>Skills</h2>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+        <li>HTML, CSS & JavaScript</li>
+        <li>Software Engineering</li>
+        <li>Object Oriented Programming</li>
+        <li>C++, C#, DSA</li>
+        <li>Data Analytics</li>
+        <li>Digital Marketing</li>
+        <li>Freelancing</li>
+        <li>MS Office (Word, Excel, PowerPoint)</li>
+        <li>Creative Writing</li>
+        <li>Mathematical Skills</li>
+        <li>Problem Solving</li>
+        <li>Email Marketing</li>
+        <li>Cyber Security Basics</li>
+        <li>Management Skills</li>
+        <li>Professionalism</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="projects px-4 md:px-12">
+      <h2>Projects</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="card">
+          <h3>Bus Route & Ticket Check</h3>
+          <p>
+            A web-based system that allows users to check available bus routes
+            and verify ticket information easily.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Sour Taste</h3>
+          <p>
+            An interactive food website designed to showcase menus, highlight
+            dishes, and provide a smooth, engaging browsing experience for
+            users.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Good Night Planes</h3>
+          <p>
+            A web platform that simplifies hangar bookings by connecting
+            aircraft owners with hangar providers through an easy-to-use online
+            system.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="px-4 md:px-12">
+      <h2>Contact Me</h2>
+      <form class="w-full md:w-2/3 lg:w-1/2 mx-auto">
+        <p>
+          <label>Name: <input type="text" required /></label>
+        </p>
+        <p>
+          <label>Email: <input type="email" required /></label>
+        </p>
+        <p>
+          <label>Message: <textarea required></textarea></label>
+        </p>
+        <p><input type="submit" value="Send" /></p>
+      </form>
+    </section>
+
+    <footer class="text-sm md:text-base">
+      <p>© 2025 Muhammad Junaid Attique | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
