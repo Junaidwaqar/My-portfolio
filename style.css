@@ -152,7 +152,19 @@ footer {
   font-weight: bold;
 }
 
+.card a{
+  color: #cde0ff;
+   background-color: #003366;
+   text-decoration: underline;
+}
+.card a:hover{
+  color: #121212;
+  background-color: #ffcc00;
+  text-decoration: solid;
+}
+
 .pdf-link:hover {
   text-decoration: underline;
   color: darkred;
 }
+
